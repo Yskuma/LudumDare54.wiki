@@ -7,3 +7,14 @@ Welcome to the LudumDare54 wiki!
 - Strategic management game with limited space (Upgrade style)
 - Strategic management game with limited space (Managed Decline)
 - Limited carry volume (Trading or otherwise)
+- Limited space for tools or weapons
+- Plant growing with limited space
+
+- Limited Slots (Trade something out to put something)
+
+## Don't want to or can't do
+- Full on city builder with limited space (too complicated)
+- Maze (boring)
+- Tower defence with limited slots.
+
+
