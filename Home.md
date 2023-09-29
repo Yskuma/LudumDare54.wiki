@@ -12,6 +12,9 @@ Welcome to the LudumDare54 wiki!
 - Limited volume for a container with liquids
 - Limited Slots (Trade something out to put something)
 
+## Thoughts
+- Tyrian style top down shooter with upgrade slots and weapons / engines that take up different amounts of space/power
+
 ## Don't want to or can't do
 - Full on city builder with limited space (too complicated)
 - Maze (boring)
