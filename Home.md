@@ -14,6 +14,7 @@ Welcome to the LudumDare54 wiki!
 
 ## Thoughts
 - Tyrian style top down shooter with upgrade slots and weapons / engines that take up different amounts of space/power
+- Prison with limited cells, if you put incompatible people together then they fight.
 
 ## Don't want to or can't do
 - Full on city builder with limited space (too complicated)
