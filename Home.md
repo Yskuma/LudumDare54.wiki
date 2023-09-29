@@ -9,7 +9,7 @@ Welcome to the LudumDare54 wiki!
 - Limited carry volume (Trading or otherwise)
 - Limited space for tools or weapons
 - Plant growing with limited space
-
+- Limited volume for a container with liquids
 - Limited Slots (Trade something out to put something)
 
 ## Don't want to or can't do
