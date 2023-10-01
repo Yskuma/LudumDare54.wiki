@@ -23,3 +23,10 @@
 
 
 # Guns
+Single bullet (Straight / left 10 deg / right 10 deg)
+Three bullet spread
+Sine wave
+Spiral
+Orbit
+Wave (wide projectile)
+Slow moving bomb
